@@ -24,4 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "TravelToWorlds"
 include(":app")
- 
+include(":phone")
